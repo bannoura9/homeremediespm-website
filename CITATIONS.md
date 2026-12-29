@@ -17,7 +17,6 @@ variants as different businesses and splits the trust between them.
 
 ```
 Business name:  Home Remedies Property Management
-Street:         3923 West 99th Pl.
 City/State/ZIP: Westminster, CO 80031
 Phone:          (303) 515-1352
 Website:        https://www.homeremediespm.com

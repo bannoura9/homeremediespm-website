@@ -33,7 +33,6 @@ formatting.
 
 ```
 Business name:   Home Remedies Property Management
-Street address:  3923 West 99th Pl.
 City:            Westminster
 State:           CO
 ZIP:             80031
