@@ -114,13 +114,25 @@
 
   /* Mobile menu toggle */
   var toggle = document.querySelector(".nav-toggle");
+  var mobileMenu = document.getElementById("mobileMenu");
+  function placeMobileMenu() {
+    var header = document.querySelector(".site-header");
+    if (!header) return;
+    document.documentElement.style.setProperty(
+      "--menu-top",
+      Math.round(header.getBoundingClientRect().bottom) + "px"
+    );
+  }
   if (toggle) {
     toggle.addEventListener("click", function () {
+      placeMobileMenu();
       document.body.classList.toggle("nav-open");
       var open = document.body.classList.contains("nav-open");
       toggle.setAttribute("aria-expanded", open ? "true" : "false");
     });
   }
+  window.addEventListener("resize", placeMobileMenu);
+  window.addEventListener("scroll", placeMobileMenu, { passive: true });
   /* Close mobile menu on link click */
   document.querySelectorAll(".mobile-menu a").forEach(function (a) {
     a.addEventListener("click", function () {
@@ -252,9 +264,11 @@
       '</div>' +
       '<button class="announce__close" type="button" aria-label="Dismiss announcement">×</button>';
     document.body.insertBefore(bar, document.body.firstChild);
+    placeMobileMenu();
     bar.querySelector(".announce__close").addEventListener("click", function () {
       bar.remove();
       sessionStorage.setItem("hr_announce_closed", "1");
+      placeMobileMenu();
     });
   })();
 
