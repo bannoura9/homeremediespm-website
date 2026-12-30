@@ -86,7 +86,7 @@ Nadir can pull himself.
   domain DNS still registered at Wix (risk if that plan is ever cancelled
   without moving nameservers first).
 - **Google Business Profile** (browser is signed into the managing account):
-  address/phone **3923 W 99th Pl, Westminster · (303) 515-1352** — correct,
+  address/phone **Westminster, CO 80031 · (303) 515-1352** — correct,
   matches site. **5.0★, 14 reviews.** Profile interactions jumped from ~0/mo
   (Mar–Jun) to ~24 in July after the SEO push. Gaps found:
   - Photos not updated in 901 days (~2.5 yrs) — biggest easy lever, **needs
@@ -211,7 +211,7 @@ prompts, stop and ask if stuck twice on the same step). Canonical NAP block
 for this project:
 - **Name**: Home Remedies Property Management (never "Home Remedies PM" or
   other abbreviations in directory submissions)
-- **Address**: 3923 West 99th Pl., Westminster, CO 80031
+- **Address**: Westminster, CO 80031
 - **Phone**: (303) 515-1352 — never (720) 722-0357
 - **Categories**: Property Management Company (primary) / Real Estate Agency
   (secondary)

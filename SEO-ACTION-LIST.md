@@ -6,7 +6,7 @@ Copy/paste this. Any variation weakens the signal.
 
 ```
 Name:     Home Remedies Property Management and Real Estate Services LLC
-Address:  3923 W 99th Pl, Westminster, CO 80031
+Address:  Westminster, CO 80031
 Phone:    (303) 515-1352
 Email:    homeremediespm@gmail.com
 Website:  https://www.homeremediespm.com/
